@@ -48,7 +48,7 @@ profiles:
         label: "GitHub"
       - icon: "fa-brands fa-linkedin"
         url: "https://www.linkedin.com/in/sangjun-park-0308963a3"
-        label: "GitHub"
+        label: "LinkedIn"
 
   - name: "Seoyoung Lee"
     role: "Intern"
@@ -64,7 +64,7 @@ profiles:
         label: "GitHub"
       - icon: "fa-brands fa-linkedin"
         url: "https://www.linkedin.com/in/seoyoung-lee-a868a93a3"
-        label: "GitHub"
+        label: "LinkedIn"
 
   - name: "Sion Lee"
     role: "Intern"
@@ -80,7 +80,21 @@ profiles:
         label: "GitHub"
       - icon: "fa-brands fa-linkedin"
         url: "https://www.linkedin.com/in/zion0815"
-        label: "GitHub"
+        label: "LinkedIn"
 
+  - name: "Hyewon Cho"
+    role: "Intern"
+    affiliation: "Kookmin University"
+    image: "HYEOWN.jpg"
+    image_circular: true
+    socials:
+      - icon: "fa-solid fa-envelope"
+        url: "agung2374@kookmin.ac.kr"
+        label: "Email"
+      - icon: "fa-brands fa-github"
+        url: "https://github.com/agunggung22"
         label: "GitHub"
+      - icon: "fa-brands fa-linkedin"
+        url: "https://www.linkedin.com/in/%ED%98%9C%EC%9B%90-%EC%A1%B0-b48602426"
+        label: "LinkedIn"
 ---
