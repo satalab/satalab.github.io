@@ -85,7 +85,7 @@ profiles:
   - name: "Hyewon Cho"
     role: "Intern"
     affiliation: "Kookmin University"
-    image: "HYEOWN.jpg"
+    image: "HYEWON.jpg"
     image_circular: true
     socials:
       - icon: "fa-solid fa-envelope"
