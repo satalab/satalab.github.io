@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/";
           },
-        },{id: "post-prof-se-min-lim-will-serve-on-the-program-committee-for-hpc-asia-2027",
+        },{id: "post-welcome-aboard-hyewon",
+        
+          title: "Welcome aboard, Hyewon!",
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/news/2026/lab_9/";
+          
+        },
+      },{id: "post-prof-se-min-lim-will-serve-on-the-program-committee-for-hpc-asia-2027",
         
           title: "Prof. Se-Min Lim will serve on the Program Committee for HPC Asia 2027!...",
         
