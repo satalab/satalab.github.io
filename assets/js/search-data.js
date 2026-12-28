@@ -165,9 +165,9 @@ ninja.data = [{
             window.location.href = "/news/2025/lab_3/";
           
         },
-      },{id: "post-welcome-aboard-hunjune-and-sangjun",
+      },{id: "post-welcome-aboard-sangjun",
         
-          title: "Welcome aboard, Hunjune and Sangjun!",
+          title: "Welcome aboard, Sangjun!",
         
         description: "",
         section: "Posts",
